@@ -1,0 +1,143 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>EGY TECH - Contact</title>
+  <style>
+    body {
+      margin: 0;
+      font-family: Arial, sans-serif;
+      background-color: #111;
+      color: white;
+    }
+
+    /* Navbar container */
+    .navbar {
+      background-color: #d61616;
+      overflow: hidden;
+    }
+
+    .navbar a {
+      float: left;
+      display: block;
+      color: black;
+      text-align: center;
+      padding: 14px 20px;
+      text-decoration: none;
+      font-size: 20px;
+    }
+
+    .navbar a:hover {
+      background-color: #ddd;
+      color: black;
+    }
+
+    .navbar a#contact {
+      background-color: #000;
+      color: red;
+    }
+
+    #egy {
+      text-align: center;
+      background-color: black;
+      padding: 10px;
+    }
+
+    #egy img {
+      width: 250px;
+      height: 100px;
+    }
+
+    /* Contact Section */
+    .contact-section {
+      padding: 40px 20px;
+      max-width: 600px;
+      margin: auto;
+    }
+
+    .contact-section h2 {
+      color: red;
+      text-align: center;
+      margin-bottom: 20px;
+    }
+
+    .contact-section p {
+      color: #ccc;
+      text-align: center;
+      margin-bottom: 30px;
+    }
+
+    form {
+      background-color: #222;
+      padding: 20px;
+      border-radius: 10px;
+    }
+
+    label {
+      display: block;
+      margin-bottom: 6px;
+      font-weight: bold;
+      color: #f0f0f0;
+    }
+
+    input[type="text"],
+    input[type="email"],
+    textarea {
+      width: 100%;
+      padding: 10px;
+      margin-bottom: 15px;
+      border: none;
+      border-radius: 5px;
+      background-color: #333;
+      color: white;
+    }
+
+    input[type="submit"] {
+      background-color: red;
+      color: white;
+      border: none;
+      padding: 10px 20px;
+      font-size: 16px;
+      border-radius: 5px;
+      cursor: pointer;
+      transition: background-color 0.3s;
+    }
+
+    input[type="submit"]:hover {
+      background-color: darkred;
+    }
+  </style>
+</head>
+<body>
+
+  <div id="egy" class="navbar">
+    <img src="ChatGPT Image Aug 7, 2025, 01_48_28 AM.png" alt="EGY TECH Logo">
+  </div>
+
+  <div class="navbar">
+    <a href="home.html">Home</a>
+    <a href="services.html">Services</a>
+    <a id="contact" href="contact.html">Contact</a>
+  </div>
+
+  <div class="contact-section">
+    <h2>Contact Us</h2>
+    <p>If you have any questions or need assistance, please reach out to us.</p>
+    
+    <!-- Feedback form using FormSubmit -->
+    <form action="https://formsubmit.co/egytech.web@gmail.com" method="POST">
+      <label for="name">Name:</label>
+      <input type="text" id="name" name="name" required>
+
+      <label for="email">Email:</label>
+      <input type="email" id="email" name="email" required>
+
+      <label for="message">Message:</label>
+      <textarea id="message" name="message" rows="4" required></textarea>
+
+      <input type="submit" value="Send">
+    </form>
+  </div>
+
+</body>
+</html>
